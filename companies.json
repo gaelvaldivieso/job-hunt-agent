@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Newton Europe",
+    "type": "manual",
+    "url": "https://www.newtoneurope.com/careers",
+    "note": "Confirmar si usan Greenhouse/Lever - revisar la URL de una vacante actual, si tiene 'grnh.se' o 'lever.co' en el link, cambiar el type."
+  },
+  {
+    "name": "Amazon",
+    "type": "manual",
+    "url": "https://www.amazon.jobs/en/search?base_query=operations+graduate"
+  },
+  {
+    "name": "L'Oreal",
+    "type": "manual",
+    "url": "https://careers.loreal.com/en_US/jobs/search"
+  },
+  {
+    "name": "P&G",
+    "type": "manual",
+    "url": "https://www.pgcareers.com/global/en/students"
+  },
+  {
+    "name": "EJEMPLO - empresa con Greenhouse",
+    "type": "greenhouse",
+    "token": "reemplazar-con-token-real",
+    "keywords": ["operations", "graduate", "analyst"],
+    "note": "El token es el nombre en la URL de sus vacantes: boards.greenhouse.io/{token}"
+  },
+  {
+    "name": "EJEMPLO - empresa con Lever",
+    "type": "lever",
+    "token": "reemplazar-con-token-real",
+    "keywords": ["consulting", "graduate"],
+    "note": "El token es el nombre en la URL: jobs.lever.co/{token}"
+  }
+]
